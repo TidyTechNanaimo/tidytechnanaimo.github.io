@@ -25,7 +25,7 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 h1,h2,h3{line-height:1.05;letter-spacing:-.03em;margin:0}
-h1{font-size:clamp(2.4rem,5.4vw,3.8rem);font-weight:800}
+h1{font-size:clamp(2.2rem,4.8vw,3.4rem);font-weight:800}
 h2{font-size:clamp(1.9rem,4vw,2.7rem);font-weight:800}
 h3{font-size:1.35rem;font-weight:600;letter-spacing:-.01em}
 p{margin:0}
@@ -84,7 +84,10 @@ section{padding:72px 0}
 .band{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .intro{max-width:36rem;margin-top:14px;color:var(--muted)}
 .split{display:grid;gap:44px;margin-top:44px}
-@media (min-width:820px){.split{grid-template-columns:1fr 1fr;gap:64px}}
+.split>div>div+div{margin-top:44px}
+.split .grp{margin:0 0 28px}
+@media (min-width:640px){.split{grid-template-columns:repeat(2,1fr);gap:40px}}
+@media (min-width:1060px){.split{grid-template-columns:repeat(4,1fr)}}
 .split ul{list-style:none;margin:16px 0 0;padding:0}
 .split li{padding:16px 0;border-top:1px solid var(--line)}
 .split li strong{display:block;font-weight:600}
@@ -99,24 +102,19 @@ section{padding:72px 0}
 /* pricing */
 .plans{margin-top:40px}
 .plan{display:grid;gap:10px 28px;padding:24px 0;border-top:1px solid var(--line);align-items:center}
-@media (min-width:760px){.plan{grid-template-columns:170px 1fr auto auto}}
+@media (min-width:760px){.plan{grid-template-columns:170px 1fr 200px}}
 .plan p{color:var(--muted)}
-.price{font-weight:800;font-size:2rem;letter-spacing:-.04em}
+.price{font-weight:800;font-size:2rem;letter-spacing:-.04em;text-align:right}
+.price small{display:block;font-size:.85rem;font-weight:600;letter-spacing:0;color:var(--muted);white-space:nowrap}
+.price .unit{font-size:1.25rem;margin-left:.35em;letter-spacing:0}
 .plan.best{background:var(--tint);border-radius:16px;padding:24px 20px;margin:0 -20px;border-top-color:transparent}
-.tag{display:inline-block;font-size:.82rem;font-weight:600;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:.1rem .65rem;margin-left:8px;vertical-align:middle;letter-spacing:0}
+.tag{display:block;width:fit-content;font-size:.82rem;font-weight:600;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:.1rem .65rem;margin-top:8px;letter-spacing:0}
 
 /* booking */
-.book{display:grid;gap:44px}
-@media (min-width:860px){.book{grid-template-columns:.8fr 1.2fr;gap:72px}}
-.contact{margin-top:28px;display:grid;gap:6px;color:var(--muted)}
-.contact b{color:var(--ink);font-weight:600}
-form{display:grid;gap:18px}
-.row{display:grid;gap:18px}
-@media (min-width:560px){.row{grid-template-columns:1fr 1fr}}
-label.f{display:grid;gap:6px;font-weight:600;font-size:.95rem}
+.book{text-align:center}
+.callnum svg{width:.8em;height:.8em;flex:none}
+.callnum{display:inline-flex;align-items:center;gap:.3em;margin-top:20px;font-weight:800;font-size:clamp(2.6rem,9vw,5rem);line-height:1;letter-spacing:-.03em;text-decoration:none;color:var(--accent)}
 input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:.7rem .9rem;width:100%}
-textarea{min-height:110px;resize:vertical}
-#sent{color:var(--muted);min-height:1.5em}
 .grp{margin:44px 0 4px;font-size:1.1rem;color:var(--muted)}.grp:first-child{margin-top:0}
 .note{font-size:.85rem;color:var(--muted)}
 .facts li.note{border-left:0;padding-left:0}
@@ -141,7 +139,7 @@ textarea{min-height:110px;resize:vertical}
 .pop{position:absolute;width:40%;background:#F4F0EA;color:#2B0A12;border-radius:6px;font-size:.62rem;line-height:1.3;box-shadow:0 6px 14px rgba(0,0,0,.4);overflow:hidden}
 .pop b{display:block;background:#C21F3A;color:#fff;padding:3px 7px}
 .pop span{display:block;padding:6px 8px}
-.vstat{margin:0;font-weight:600;background:var(--tint);border-radius:999px;padding:.4rem 1.1rem}
+
 
 footer{padding:28px 0 40px;color:var(--muted);font-size:.95rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bug{animation:none}}
@@ -162,8 +160,8 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.95rem}
 <main>
 <div class="wrap hero">
   <div>
-    <h1>Clean phones. Safe, fast computers.</h1>
-    <p class="lede">TidyTech sanitizes and declutters your phone, removes viruses from your computer and brings slow devices back up to speed.</p>
+    <h1>Clean phones. Safe, fast computers and Trusted Tech Services.</h1>
+    <p class="lede">TidyTech declutters and removes viruses from your phone and computer, brings slow devices back up to speed and offers many other tech-based services.</p>
     <div class="cta">
       <a class="btn" href="#book">Book a service</a>
       <a class="btn ghost" href="#services">See what’s included</a>
@@ -205,7 +203,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.95rem}
       </div>
     </div>
     </div>
-    <p class="vstat" id="vcount"></p>
+    
     <label for="wipe">Drag to Clean-up Your Device</label>
     <input id="wipe" type="range" min="0" max="100" value="0">
   </div>
@@ -217,22 +215,84 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.95rem}
     <p class="intro">Pick one service, or book them together for the best price.</p>
     <div class="split">
       <div>
-        <h3>Phone physical clean</h3>
-        <ul>
-          <li><strong>Screen and glass</strong><span>A coating-safe cleaner lifts fingerprints and smears without stripping the screen.</span></li>
-          <li><strong>Ports and speakers</strong><span>Pocket lint and dust come out of the charging port, speaker grilles and mic holes.</span></li>
-          <li><strong>Buttons and camera rings</strong><span>Detailed where grime collects.</span></li>
-          <li><strong>Full sanitize</strong><span>The whole phone wiped with phone-safe disinfectant.</span></li>
-        </ul>
+        <h3 class="grp">Phone services</h3>
+        <div>
+          <h3>Phone digital declutter</h3>
+          <ul>
+            <li><strong>Photos and videos</strong><span>Duplicates, screenshots and blurry shots sorted into a pile for you to approve.</span></li>
+            <li><strong>Apps and caches</strong><span>Unused apps and bloated caches cleared to free up space.</span></li>
+            <li><strong>Messages and downloads</strong><span>Old attachments and forgotten files found and removed.</span></li>
+            <li><strong>Virus and malware removal</strong><span>Malicious apps, spyware and suspicious settings found and removed.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Phone data transfer</h3>
+          <ul>
+            <li><strong>Contacts, photos and videos</strong><span>Moved safely to your new phone so nothing gets left behind.</span></li>
+            <li><strong>Messages, apps and settings</strong><span>Carried over so your new phone feels like your old one.</span></li>
+            <li><strong>iPhone, Android or both</strong><span>Transfers between the same type of phone or a different one.</span></li>
+            <li><strong>Free clean-up first</strong><span>A free Declutter &amp; Virus Removal on your old phone before anything is moved.</span></li>
+            <li><span class="note">* All data will remain on the old device, unless asked to be removed or wiped clean, or if it needs to be removed for other reasons (we will confirm before any deletion of personal files). TidyTech takes no responsibility for lost or unrecoverable files.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Older phone unlocking</h3>
+          <ul>
+            <li><span>Have an older phone your provider isn’t helping unlock? We might be able to help!*<br><span class="note">* The unlock fee is charged upfront and will be refunded if unlocking is not possible.</span></span></li>
+          </ul>
+        </div>
       </div>
       <div>
-        <h3>Phone digital declutter</h3>
-        <ul>
-          <li><strong>Photos and videos</strong><span>Duplicates, screenshots and blurry shots sorted into a pile for you to approve.</span></li>
-          <li><strong>Apps and caches</strong><span>Unused apps and bloated caches cleared to free up space.</span></li>
-          <li><strong>Messages and downloads</strong><span>Old attachments and forgotten files found and removed.</span></li>
-          <li><strong>Virus and malware removal</strong><span>Malicious apps, spyware and suspicious settings found and removed.</span></li></ul></div><div><h3>Computer virus removal</h3><ul><li><strong>Scan and removal</strong><span>Viruses, malware, spyware and adware found and removed with trusted tools.</span></li><li><strong>Browser clean-up</strong><span>Hijacked homepages, rogue extensions and pop-up ads removed.</span></li><li><strong>Password and account check</strong><span>We look for signs your accounts were exposed and help you secure them.</span></li><li><strong>Protection setup</strong><span>Updates, a trusted antivirus and safe browsing settings put in place.</span></li></ul></div><div><h3>Computer speed-up</h3><ul><li><strong>Startup and background apps</strong><span>Programs that slow down boot-up are trimmed so your computer starts faster.</span></li><li><strong>Disk clean-up</strong><span>Temporary files, old installers and duplicate files cleared out.</span></li><li><strong>Updates and drivers</strong><span>Your operating system, drivers and key software brought up to date.</span></li><li><strong>Hardware check</strong><span>We check drive health and tell you if more memory or an SSD would help.</span></li>
-        </ul>
+        <h3 class="grp">Computer services</h3>
+        <div>
+          <h3>Computer virus removal</h3>
+          <ul>
+            <li><strong>Scan and removal</strong><span>Viruses, malware, spyware and adware found and removed with trusted tools.</span></li>
+            <li><strong>Browser clean-up</strong><span>Hijacked homepages, rogue extensions and pop-up ads removed.</span></li>
+            <li><strong>Password and account check</strong><span>We look for signs your accounts were exposed and help you secure them.</span></li>
+            <li><strong>Protection setup</strong><span>Updates, a trusted antivirus and safe browsing settings put in place.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Computer speed-up</h3>
+          <ul>
+            <li><strong>Startup and background apps</strong><span>Programs that slow down boot-up are trimmed so your computer starts faster.</span></li>
+            <li><strong>Disk clean-up</strong><span>Temporary files, old installers and duplicate files cleared out.</span></li>
+            <li><strong>Updates and drivers</strong><span>Your operating system, drivers and key software brought up to date.</span></li>
+            <li><strong>Hardware check</strong><span>We check drive health and tell you if more memory or an SSD would help.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h3 class="grp">Web design services</h3>
+        <div>
+          <h3>Business SEO setup</h3>
+          <ul>
+            <li><strong>Apple Maps</strong><span>Your business added so iPhone users can find you.</span></li>
+            <li><strong>Google Maps and Google Business Page</strong><span>Set up so customers can find you in local search.</span></li>
+            <li><strong>Bing Places</strong><span>Your business listed on Bing and Microsoft search.</span></li>
+            <li><strong>Yellow Pages, Yelp and Foursquare</strong><span>Directory listings set up with your business details.</span></li>
+            <li><span class="note">* Other ranking and SEO services are available upon request.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Custom web design</h3>
+          <ul>
+            <li><strong>Built for your business</strong><span>A website designed around your brand, services and customers.</span></li>
+            <li><strong>Works on every screen</strong><span>Looks and works great on phones, tablets and computers.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h3 class="grp">Other services</h3>
+        <div>
+          <h3>RFID/NFC tag cloning</h3>
+          <ul>
+            <li><strong>Low and high frequency</strong><span>Both low-frequency (125 kHz) and high-frequency (13.56 MHz) contactless cards and tags cloned.</span></li>
+            <li><strong>Other frequencies</strong><span>Other frequencies and tags may also be available. Contact us for more details.</span></li>
+            <li><span class="note">* We only copy cards and tags you own or have permission to copy.</span></li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
@@ -242,9 +302,9 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.95rem}
   <div class="wrap">
     <h2>How it works</h2>
     <ol class="steps">
-      <li><h3>Book a time</h3><p>Choose drop-off or a visit. Some services can also be done remotely. Contact us to see if your device qualifies for remote service.</p></li>
-      <li><h3>We work, you approve</h3><p>We explain the plan before we start, then get to work on your phone or computer.</p></li>
-      <li><h3>Leave with a report</h3><p>You get a short summary of what we fixed and a few habits that keep your devices healthy.</p></li>
+      <li><h3>Book a time</h3><p>Choose drop-off, an in-home visit or pick-up. Some services can also be done remotely. Contact us to see if your device qualifies for remote service.</p></li>
+      <li><h3>We diagnose, you approve</h3><p>We explain the plan before we start, then get to work on your phone, computer or other tech service, so you know what to expect.</p></li>
+      <li><h3>Leave with a report</h3><p>You get a short summary of what we fixed or completed to keep your devices and services working well.</p></li>
     </ol>
   </div>
 </section>
@@ -255,69 +315,43 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.95rem}
     
     <div class="plans"><h3 class="grp">Phones</h3>
       <div class="plan">
-        <h3>Shine</h3>
-        <p>A complete physical clean of the screen, all ports, buttons, camera lenses, speaker grilles and microphone holes, as well as a full sanitization of the device.</p>
-        <div class="price">$10</div>
-        <a class="btn ghost sm" href="#book" data-plan="Shine (physical clean)">Choose Shine</a>
+        <h3>Older phone unlocking</h3>
+        <p>Have an older phone your provider isn’t helping unlock? We might be able to help!*<br><span class="note">* The unlock fee is charged upfront and will be refunded if unlocking is not possible.</span></p>
+        <div class="price">$20</div>
+        
       </div>
       <div class="plan">
         <h3>Declutter &amp; Virus Removal</h3>
         <p>Photos, apps, messages and storage cleared, plus virus and malware removal, with a backup check.*<br><span class="note">* Files are backed up only when they can be backed up and recovered. TidyTech takes no responsibility for lost or unrecoverable files.</span></p>
         <div class="price">$20</div>
-        <a class="btn ghost sm" href="#book" data-plan="Declutter &amp; Virus Removal">Choose Declutter</a>
+        
       </div>
       <div class="plan best">
-        <h3>Full refresh<span class="tag">Best value</span></h3>
-        <p>Both services for the ultimate TidyTech phone clean-up experience.</p>
+        <h3>Phone data transfer<span class="tag">Best value</span></h3>
+        <p>Everything moved safely to your new device, with a free Declutter &amp; Virus Removal before the transfer.*<br><span class="note">* All data will remain on the old device, unless asked to be removed or wiped clean, or if it needs to be removed for other reasons (we will confirm before any deletion of personal files). TidyTech takes no responsibility for lost or unrecoverable files.</span></p>
         <div class="price">$25</div>
-        <a class="btn sm" href="#book" data-plan="Full refresh (both)">Choose Full refresh</a></div><h3 class="grp">Computers</h3><div class="plan"><h3>Speed-up</h3><p>Startup, disk, updates and drivers tuned for a faster computer.</p><div class="price">$50</div><a class="btn ghost sm" href="#book" data-plan="Speed-up">Choose Speed-up</a></div><div class="plan"><h3>Virus removal</h3><p>Full scan, malware removal, browser clean-up and protection setup.</p><div class="price">$100</div><a class="btn ghost sm" href="#book" data-plan="Virus removal">Choose Virus removal</a></div><div class="plan best"><h3>Full tune-up<span class="tag">Best value</span></h3><p>Virus removal and speed-up together, plus a written summary of the work.</p><div class="price">$120</div><a class="btn sm" href="#book" data-plan="Full tune-up (both)">Choose Full tune-up</a>
-      </div>
+        
+      </div><h3 class="grp">Computers</h3><div class="plan"><h3>Speed-up</h3><p>Startup &amp; disk clean-up, updates and drivers tuned for a faster computer.</p><div class="price">$50</div></div><div class="plan"><h3>Virus removal</h3><p>Full scan, malware removal, browser clean-up and protection setup.</p><div class="price">$100</div></div><div class="plan best"><h3>Full tune-up<span class="tag">Best value</span></h3><p>Virus removal and speed-up together, plus a written summary of the work.</p><div class="price">$120</div></div><h3 class="grp">Web design services</h3><div class="plan"><h3>Business SEO setup</h3><p>Business listings set up on Apple Maps, Google Maps and Google Business Page, Bing Places, Yellow Pages, Yelp and Foursquare.*<br><span class="note">* Other ranking and SEO services are available upon request.</span></p><div class="price">$250</div></div><div class="plan best"><h3>Custom web design<span class="tag">Best value</span></h3><p>A custom website designed and built for your business. All web design packages include a free Business SEO setup in the quote.</p><div class="price">Varies<small>contact us for a quote</small></div></div><h3 class="grp">Other services</h3><div class="plan"><h3>RFID/NFC tag cloning</h3><p>RFID/NFC tag cloning for both low-frequency (125 kHz) and high-frequency (13.56 MHz) contactless cards and tags. Other frequencies and tags may also be available. Contact us for more details.*<br><span class="note">* We only copy cards and tags you own or have permission to copy.</span></p><div class="price">$40<span class="unit">per tag/card</span><small>or 3 for $100</small></div></div>
     </div>
   </div>
 </section>
 
 <section id="book">
   <div class="wrap book">
-    <div>
-      <h2>Book a service</h2>
-      <p class="intro">Tell us about your device and we’ll reply with the next appointment time we have available.</p>
-      <div class="contact">
-        <span><b>Email</b> <a href="mailto:TidyTechNanaimo@Gmail.com">TidyTechNanaimo@Gmail.com</a></span>
-        <span><b>Phone</b> <a href="tel:+12507974474">250-797-4474</a></span>
-        <span><b>Please call for faster response time.</b></span>
-      </div>
-    </div>
-    <form id="bookform">
-      <div class="row">
-        <label class="f">Your name<input name="who" required autocomplete="name"></label>
-        <label class="f">Email or phone number<input name="contact" required autocomplete="email"></label>
-      </div>
-      <div class="row">
-        <label class="f">Device and model<input name="model" placeholder="For example, iPhone 15 or HP laptop" required></label>
-        <label class="f">Service
-          <select name="service" id="service">
-            <optgroup label="Phones"><option>Shine (physical clean)</option>
-            <option>Declutter &amp; Virus Removal</option>
-            <option selected>Full refresh (both)</option></optgroup><optgroup label="Computers"><option>Speed-up</option><option>Virus removal</option><option>Full tune-up (both)</option></optgroup>
-          </select>
-        </label>
-      </div>
-      <label class="f">Anything we should know?<textarea name="note" placeholder="Storage warnings, a cracked screen, the best time to reach you"></textarea></label>
-      <div><button class="btn" type="submit">Send booking request</button></div>
-      <p id="sent" role="status"></p>
-    </form>
+    <h2>Book a service</h2>
+    <a class="callnum" href="tel:+12507974474"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M11 18.5h2"/></svg>250-797-4474</a>
   </div>
 </section>
 </main>
 
-<footer class="wrap">© 2026 TidyTech | Phone clean-up, virus removal and computer speed-ups.<br>* Files are backed up only when they can be backed up and recovered. TidyTech takes no responsibility for lost or unrecoverable files.</footer>
+<footer class="wrap">© 2026 TidyTech. Phone clean-up, virus removal and computer speed-ups.<br>* Files are backed up only when they can be backed up and recovered. TidyTech takes no responsibility for lost or unrecoverable files.</footer>
 
 <script>
 (function(){
   var phone=document.getElementById('phone'),range=document.getElementById('wipe'),icons=document.getElementById('icons'),touched=false;
   for(var i=0;i<12;i++){var s=document.createElement('i');s.style.background='hsl('+(i*31+170)+' 62% 56%)';icons.appendChild(s);}
-  var pc=document.getElementById('pc'),vc=document.getElementById('vcount'),items=pc.querySelectorAll('[data-at]');
-  function set(v){v=+v;phone.style.setProperty('--w',v+'%');pc.style.setProperty('--s',v+'%');range.value=v;var n=0;items.forEach(function(el){if(+el.getAttribute('data-at')>v)n++;});var txt=n===0?'All clear. No threats left.':(n===items.length?n+' threats found':n+(n===1?' threat':' threats')+' left');vc.textContent=txt;range.setAttribute('aria-valuetext',txt);}
+  var pc=document.getElementById('pc');
+  function set(v){v=+v;phone.style.setProperty('--w',v+'%');pc.style.setProperty('--s',v+'%');range.value=v;}
   range.addEventListener('input',function(){touched=true;set(range.value);});
   range.addEventListener('pointerdown',function(){touched=true;});
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){set(50);}
@@ -330,21 +364,8 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.95rem}
       if(p<1)requestAnimationFrame(step);
     })(performance.now());
   }
-  var sel=document.getElementById('service');
-  document.querySelectorAll('[data-plan]').forEach(function(b){
-    b.addEventListener('click',function(){sel.value=b.getAttribute('data-plan');});
-  });
-  document.getElementById('bookform').addEventListener('submit',function(e){
-    e.preventDefault();
-    var form=e.target,f=form.elements,btn=form.querySelector('button[type=submit]'),out=document.getElementById('sent');
-    
-    btn.disabled=true;out.textContent='Sending your request…';
-    fetch('https://formsubmit.co/ajax/TidyTechNanaimo@Gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:'Booking request: '+f.service.value,_template:'table',name:f.who.value,contact:f.contact.value,device:f.model.value,service:f.service.value,notes:f.note.value})})
-      .then(function(r){return r.json().then(function(d){if(!r.ok||d.success==='false'||d.success===false)throw new Error('send failed');});})
-      .then(function(){btn.disabled=false;form.reset();out.textContent='Thank you! Your request was sent. We’ll reply with an appointment time. For a faster response, please call 250-797-4474.';})
-      .catch(function(){btn.disabled=false;out.innerHTML='Sorry, your request could not be sent. Please call 250-797-4474 or email <a href="mailto:TidyTechNanaimo@Gmail.com">TidyTechNanaimo@Gmail.com</a>.';});
-  });
 })();
 </script>
 </body>
 </html>
+
