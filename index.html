@@ -131,6 +131,21 @@ section{padding:72px 0}
 /* booking */
 .book{text-align:center}
 .callnum svg{width:.8em;height:.8em;flex:none}
+.remote{margin-top:56px}
+.remote h3{font-size:1.5rem}
+.rlogos{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:20px}
+.rlogo{display:inline-flex;align-items:center;gap:12px;padding:14px 28px;border-radius:14px;color:#fff;font-weight:800;font-size:1.25rem;letter-spacing:-.01em;text-decoration:none;text-align:left;transition:transform .15s,filter .15s}
+.rlogo:hover{transform:translateY(-2px);filter:brightness(1.1)}
+.rlogo.tv{background:#0E8EE9}
+.rlogo.ad{background:#E8392F}
+.rlogo.gr{background:#fff;color:#3C4043;box-shadow:0 0 0 1px #DADCE0 inset}
+.rlogo svg{width:34px;height:34px;flex:none}
+.rlogo small{display:block;font-size:.72rem;font-weight:600;letter-spacing:0;opacity:.92}
+.warn{max-width:900px;margin:36px auto 0;padding:28px 24px;border:4px solid #FF5A4F;border-radius:20px;background:rgba(255,90,79,.13)}
+.warnhead{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,24px)}
+.warnhead svg{flex:none;width:clamp(40px,7vw,72px);height:clamp(40px,7vw,72px)}
+.warnhead strong{color:#FF7B71;font-size:clamp(2rem,6vw,3.4rem);font-weight:800;letter-spacing:.08em;line-height:1}
+.warn p{margin:16px 0 0;font-weight:800;font-size:clamp(1.15rem,2.8vw,1.7rem);line-height:1.3;text-transform:uppercase}
 .callnum{display:inline-flex;align-items:center;gap:.3em;margin-top:20px;font-weight:800;font-size:clamp(2.6rem,9vw,5rem);line-height:1;letter-spacing:-.03em;text-decoration:none;color:var(--accent)}
 input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:.7rem .9rem;width:100%}
 .grp{margin:44px 0 4px;font-size:1.1rem;color:var(--muted)}.grp:first-child{margin-top:0}
@@ -367,6 +382,19 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.95rem;text-align:center
   <div class="wrap book">
     <h2>Book a service</h2>
     <a class="callnum" href="tel:+12507974474"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M11 18.5h2"/></svg>250-797-4474</a>
+    <div class="remote">
+      <h3>Connect remotely to us</h3>
+      <div class="rlogos">
+        <a class="rlogo tv" href="https://www.teamviewer.com/en/download/" target="_blank" rel="noopener noreferrer" aria-label="Download TeamViewer (opens in a new tab)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="13"/><path d="M9 13h12M18 9l4 4-4 4M23 19H11M14 15l-4 4 4 4"/></svg><span>TeamViewer<small>Download</small></span></a>
+        <a class="rlogo ad" href="https://anydesk.com/en/downloads" target="_blank" rel="noopener noreferrer" aria-label="Download AnyDesk (opens in a new tab)"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="26" height="17" rx="2.5"/><path d="M11 28h10M16 23v5"/></svg><span>AnyDesk<small>Download</small></span></a>
+        <a class="rlogo gr" href="https://remotedesktop.google.com/support" target="_blank" rel="noopener noreferrer" aria-label="Download Google Remote Desktop (opens in a new tab)"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span>Google Remote Desktop<small>Download</small></span></a>
+      </div>
+      <aside class="warn">
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="warnicon" viewBox="0 0 64 64"><path d="M32 6L60 56H4Z" fill="#FFC53D" stroke="#FFC53D" stroke-width="4" stroke-linejoin="round"/><rect x="29" y="22" width="6" height="19" rx="3" fill="#2B1B00"/><circle cx="32" cy="48" r="3.6" fill="#2B1B00"/></symbol></svg>
+        <div class="warnhead"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#warnicon"/></svg><strong>WARNING</strong><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#warnicon"/></svg></div>
+        <p>Do not give your connection code to anyone other than a TidyTech technician you have called yourself!</p>
+      </aside>
+    </div>
   </div>
 </section>
 </main>
@@ -402,3 +430,4 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.95rem;text-align:center
 </script>
 </body>
 </html>
+
